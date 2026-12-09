@@ -1,0 +1,6 @@
+mode,iops,p99_us,mb_per_s
+seq_write,246154,4.2,1008.2
+seq_write_ringbuf,216474,0.0,886.7
+seq_read,1304530,3.6,5343.4
+rand_read,1136962,3.1,4657.0
+rand_write,181847,4.4,744.8
